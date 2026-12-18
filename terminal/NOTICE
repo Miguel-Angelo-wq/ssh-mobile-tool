@@ -1,0 +1,9 @@
+This module contains source code from the Termux project
+(https://github.com/termux/termux-app, tag v0.118.3, modules terminal-emulator and terminal-view),
+which is itself based on Android-Terminal-Emulator by Jack Palevich.
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+Modifications for sshtool:
+- TerminalSession: the local subprocess/JNI code was replaced by a TerminalTransport interface.
+- JNI.java and the native code were removed.
+- TerminalEmulator: OSC 1337;SshToolPid=<pid> is reported to the session (used to find the shell's folder).
